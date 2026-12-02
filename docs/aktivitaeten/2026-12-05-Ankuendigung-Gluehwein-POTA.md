@@ -111,3 +111,15 @@ Alle Interessierten am Portabelfunk, Amateurfunk und an POTA-Aktivierungen sind 
 Damit auch von innen gewärmt wird und echtes Winterfeeling aufkommt, können eigene Heißgetränke sowie etwas Gebäck gerne selbst mitgebracht werden.
 
 Parkmöglichkeiten befinden sich unter anderem entlang der Straße „An der Hachinger Haid“. Auch mit öffentlichen Verkehrsmitteln ist der Treffpunkt gut erreichbar: Von der S-Bahn-Haltestelle „Unterhaching“ ist er bequem zu Fuß zu erreichen.
+
+## Würzburg
+
+Am 05.12.2026 hat der überwiegende Teil der Würzburger Fraktion leider keine Zeit. Wir treffen uns stattdessen am Dienstag den 08.12.2026 ab 14:00 LT. Wir aktivieren den "Fränkischen Marienweg", [DE-1211](https://pota.app/park/DE-1211). Der genaue Standort ist beim Sportzentrum der Universität bei folgenden Koordinaten: 49.77806, 9.97036. Parkplätze liegen direkt nebenan.
+
+Alle, die Interesse an Amateurfunk, Portabelfunk, POTA und co. haben sind herzlich eingeladen ein paar schöne Stunden mit uns zu verbringen. Ausbildungsfunkbetrieb, also spontanes ausprobieren, ist ebenfalls möglich.
+
+Wir planen 2 Kurzwellenstationen aufzubauen, gerne dürfen auch noch weitere Stationen mitgebracht und aufgebaut werden. Bandpassfilter haben wir dabei.
+
+Nehmt euch etwas warmes zu Trinken und zum Anziehen mit. Wir freuen uns auf euch.
+
+Nebenbei: Am Montag den 07.12.2026 treffen wir uns ab 18:00 in der Uni zur Fragestunde zur Vorlesung Amateurfunk. Hier können Fragen zur Prüfung, aber auch zu allgemeinen Themen gestellt werden und es gibt Gelegenheit zum gemütlichen Austausch. Solltest du Interesse haben selber die Amateurfunkprüfung zu machen komm gerne vorbei und informiere dich. Gib nur kurz per [EMail](mailto:db8kn@darc.de) bescheid.
