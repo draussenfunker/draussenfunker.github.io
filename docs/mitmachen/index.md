@@ -32,7 +32,7 @@ Neu dazu gibt es einen zweiten Flyer: vorne die Frage „Was macht ihr da eigent
 
 <div class="poster-grid flyer-grid">
   <a href="/images/mitmachen/Draussenfunker_Flyer_Amateurfunk.pdf"><img src="/images/mitmachen/Draussenfunker_Flyer_Amateurfunk.jpg" alt="Draussenfunker Flyer Amateurfunk"><span>„Was machst du da?“ – drei Seiten, mit Erklär-Grafiken</span></a>
-  <a href="https://mooxle.github.io/draussenfunken-poster/pdf/flyer.pdf"><img src="https://mooxle.github.io/draussenfunken-poster/screenshots/was-macht-ihr-da.png" alt="Flyer: Was macht ihr da eigentlich?"><span>„Was macht ihr da eigentlich?“ – Vorder- und Rückseite</span></a>
+  <a href="/images/mitmachen/Draussenfunker_Flyer_Was_macht_ihr_da.pdf"><img src="/images/mitmachen/poster/was-macht-ihr-da.jpg" alt="Flyer: Was macht ihr da eigentlich?"><span>„Was macht ihr da eigentlich?“ – Vorder- und Rückseite</span></a>
 </div>
 
 
@@ -44,14 +44,14 @@ Du machst einen Infostand, nimmst den OV mit nach draußen oder willst bei deine
 Ein Klick aufs Bild öffnet das PDF.
 
 <div class="poster-grid">
-  <a href="https://mooxle.github.io/draussenfunken-poster/pdf/was-ist-draussenfunken.pdf"><img src="https://mooxle.github.io/draussenfunken-poster/screenshots/was-ist-draussenfunken.png" alt="Poster: Was ist Draußenfunken?"><span>Was ist Draußenfunken?</span></a>
-  <a href="https://mooxle.github.io/draussenfunken-poster/pdf/was-macht-ihr-da.pdf"><img src="https://mooxle.github.io/draussenfunken-poster/screenshots/was-macht-ihr-da.png" alt="Poster: Was macht ihr da eigentlich?"><span>Was macht ihr da eigentlich?</span></a>
-  <a href="https://mooxle.github.io/draussenfunken-poster/pdf/betriebsarten.pdf"><img src="https://mooxle.github.io/draussenfunken-poster/screenshots/betriebsarten.png" alt="Poster: Wie funkt ihr eigentlich?"><span>Wie funkt ihr eigentlich?</span></a>
-  <a href="https://mooxle.github.io/draussenfunken-poster/pdf/rucksack.pdf"><img src="https://mooxle.github.io/draussenfunken-poster/screenshots/rucksack.png" alt="Poster: Was steckt im Rucksack?"><span>Was steckt im Rucksack?</span></a>
-  <a href="https://mooxle.github.io/draussenfunken-poster/pdf/aktivierung.pdf"><img src="https://mooxle.github.io/draussenfunken-poster/screenshots/aktivierung.png" alt="Poster: So läuft eine Aktivierung"><span>So läuft eine Aktivierung</span></a>
-  <a href="https://mooxle.github.io/draussenfunken-poster/pdf/antennen.pdf"><img src="https://mooxle.github.io/draussenfunken-poster/screenshots/antennen.png" alt="Poster: Antenne? Selbst gebaut!"><span>Antenne? Selbst gebaut!</span></a>
+  <a href="/images/mitmachen/poster/was-ist-draussenfunken.pdf"><img src="/images/mitmachen/poster/was-ist-draussenfunken.jpg" alt="Poster: Was ist Draußenfunken?"><span>Was ist Draußenfunken?</span></a>
+  <a href="/images/mitmachen/poster/was-macht-ihr-da.pdf"><img src="/images/mitmachen/poster/was-macht-ihr-da.jpg" alt="Poster: Was macht ihr da eigentlich?"><span>Was macht ihr da eigentlich?</span></a>
+  <a href="/images/mitmachen/poster/betriebsarten.pdf"><img src="/images/mitmachen/poster/betriebsarten.jpg" alt="Poster: Wie funkt ihr eigentlich?"><span>Wie funkt ihr eigentlich?</span></a>
+  <a href="/images/mitmachen/poster/rucksack.pdf"><img src="/images/mitmachen/poster/rucksack.jpg" alt="Poster: Was steckt im Rucksack?"><span>Was steckt im Rucksack?</span></a>
+  <a href="/images/mitmachen/poster/aktivierung.pdf"><img src="/images/mitmachen/poster/aktivierung.jpg" alt="Poster: So läuft eine Aktivierung"><span>So läuft eine Aktivierung</span></a>
+  <a href="/images/mitmachen/poster/antennen.pdf"><img src="/images/mitmachen/poster/antennen.jpg" alt="Poster: Antenne? Selbst gebaut!"><span>Antenne? Selbst gebaut!</span></a>
 </div>
 
 ::: tip Gemeinsam entstanden
-Alle Poster, den neuen Flyer und englische Versionen findest du auf der [Poster-Seite](https://mooxle.github.io/draussenfunken-poster/). Die Bilder und PDFs hier kommen direkt von dort und sind damit immer aktuell. Die Poster sind mit Feedback aus unserer Community entstanden – Quelldateien, Korrekturen und Ideen für neue Poster gibt's im [GitHub-Repo](https://github.com/mooxle/draussenfunken-poster) oder bei uns im [Discord](https://discord.gg/4RkRRwXtty).
+Alle Poster, den neuen Flyer und englische Versionen findest du auf der [Poster-Seite](https://mooxle.github.io/draussenfunken-poster/). Dort erscheinen neue Versionen und Korrekturen zuerst; die Dateien hier entsprechen dem Stand vom Dezember 2026. Die Poster sind mit Feedback aus unserer Community entstanden – Quelldateien, Korrekturen und Ideen für neue Poster gibt's im [GitHub-Repo](https://github.com/mooxle/draussenfunken-poster) oder bei uns im [Discord](https://discord.gg/4RkRRwXtty).
 :::
