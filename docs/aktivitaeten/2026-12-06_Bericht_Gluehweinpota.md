@@ -24,6 +24,8 @@ Im Mittelpunkt stand aber vor allem das persönliche Treffen.
 Es wurde viel geplaudert, gefachsimpelt, über Antennen, Funkgeräte und Funkabenteuer gesprochen.
 Dieser Mix aus Amateurfunk, Erfahrungsaustausch und nettem Socialising machte das Glühwein-POTA zu einem rundum gelungenen Treffen.
 
+Mit dabei waren: Markus DG6LP, Rosi DG5YL, Benny DO2BEN, Wolfgang DL1MIE, Alex DB7GKA, Gustav SWL, Julian DD4JS, Ingolf DL2HIR, Eric DO9RIC, Markus DD2EM, Regina DO2LRD, Fritz DK9RC, Lothar DL2OO, Michael DD0UL, Bernhard DA6BGR, Markus DM2CC, Kamala SWL, Frank DG0WOL und Iman SWL.
+
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_01a.jpg)
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_01b.jpg)
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_02.jpg)
