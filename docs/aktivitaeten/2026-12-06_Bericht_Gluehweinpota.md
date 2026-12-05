@@ -15,7 +15,7 @@ Am 05.12.2026 fand deutschlandweit das traditionelle Winterfest der Draußenfunk
 
 ## München
 
-Ab 11 Uhr haben sich einige Draußenfunker und interessierte Besucher bei Temperaturen um die -5 °C zum Glühwein-POTA im Landschaftspark Hachinger Tal (DE-0546) eingefunden.
+Ab 11 Uhr haben sich einige Draußenfunker und interessierte Besucher bei Temperaturen um die -5 °C zum Glühwein-POTA im Landschaftspark Hachinger Tal ([DE-0546](https://pota.app/park/DE-0546)) eingefunden.
 Wie auf Bestellung hat auch noch ein nächtlicher Schneefall die Landschaft mit einer weißen und perfekt zum Event passenden Puderzuckerschicht überzogen.
 Bei diesen winterlichen Bedingungen waren heiße selbstmitgebrachte Getränke nicht nur willkommen, sondern auch notwendig!
 
@@ -23,3 +23,4 @@ Insgesamt waren drei Kurzwellenstationen aufgebaut, an denen fleißig Funkbetrie
 Im Mittelpunkt stand aber vor allem das persönliche Treffen.
 Es wurde viel geplaudert, gefachsimpelt, über Antennen, Funkgeräte und Funkabenteuer gesprochen.
 Dieser Mix aus Amateurfunk, Erfahrungsaustausch und nettem Socialising machte das Glühwein-POTA zu einem rundum gelungenen Treffen.
+
