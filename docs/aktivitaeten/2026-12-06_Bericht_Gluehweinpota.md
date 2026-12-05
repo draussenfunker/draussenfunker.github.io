@@ -34,7 +34,6 @@ Dieser Mix aus Amateurfunk, Erfahrungsaustausch und nettem Socialising machte da
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_07.jpg)
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_08.jpg)
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_09.jpg)
-![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_10.jpg)
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_11.jpg)
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_12.jpg)
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_13.jpg)
