@@ -32,7 +32,6 @@ Mit dabei waren: Markus DG6LP, Rosi DG5YL, Benny DO2BEN, Wolfgang DL1MIE, Alex D
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_03.jpg)
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_04.jpg)
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_05.jpg)
-![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_06.jpg)
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_07.jpg)
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_08.jpg)
 ![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/muenchen/2026-12-05_Winterfest_Muenchen_09.jpg)
