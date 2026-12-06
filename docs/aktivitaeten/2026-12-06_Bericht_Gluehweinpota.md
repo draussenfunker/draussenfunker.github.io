@@ -5,8 +5,8 @@ description:
 type: activity
 image: /aktivitaeten/DA-0260-2024-01-06/240106_pota_DA-2060_04.jpg
 features:
-    - Ankündigung
-    - Glühweinpota
+    - Draussenfunker
+    - POTA
 ---
 
 # Glühwein-POTA
