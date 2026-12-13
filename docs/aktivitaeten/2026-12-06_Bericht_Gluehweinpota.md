@@ -30,10 +30,10 @@ Da oben am Hausbergturm im Dezember bekanntlich ein frischer Wind weht, kam die 
 
 Ein rundum gelungener Funktag mit toller Gemeinschaft, spannenden Verbindungen und bester Verpflegung. Vielen Dank an alle, die dabei waren und mitangepackt haben – 73 und bis zum nächsten Mal!
 
-![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/frankfurt/2026-12-05_Winterfest_Frankfurt_01.jpg
-![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/frankfurt/2026-12-05_Winterfest_Frankfurt_02.jpg
-![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/frankfurt/2026-12-05_Winterfest_Frankfurt_03.jpg
-![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/frankfurt/2026-12-05_Winterfest_Frankfurt_04.jpg
+![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/frankfurt/2026-12-05_Winterfest_Frankfurt_01.jpg)
+![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/frankfurt/2026-12-05_Winterfest_Frankfurt_02.jpg)
+![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/frankfurt/2026-12-05_Winterfest_Frankfurt_03.jpg)
+![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/frankfurt/2026-12-05_Winterfest_Frankfurt_04.jpg)
 
 ## München
 
