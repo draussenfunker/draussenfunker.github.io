@@ -13,6 +13,28 @@ features:
 
 Am 05.12.2026 fand deutschlandweit das traditionelle Winterfest der Draußenfunker statt.
 
+## Frankfurt am Main (Butzbach)
+
+Am Samstag, den 5. Dezember 2026, hieß es auch im hessischen Butzbach (Hoch-Weisel) wieder: Raus an die frische Luft und Funkgeräte einpacken! Zum Winterfest der Draußenfunker trafen wir uns ab 11 Uhr oben am Hausbergturm im Naturpark Taunus, um gemeinsam die POTA-Referenz [DE-0034](https://pota.app/park/DE-0034) zu aktivieren.
+
+Den Anstieg hinauf zum Turm nutzten viele direkt, um schon einmal auf Betriebstemperatur zu kommen – und das auf ganz unterschiedliche Weise: Neben der Anreise mit dem Auto sowie Bus und Bahn gab es eine sportliche Bergankunft von Olaf (DL5FH) per E-Bike samt Hundeanhänger, und Christina (DA6CN) machte sich nach ihrer Anreise mit Bus und Bahn zu Fuß aus Hoch-Weisel auf den Weg hinauf auf den Hausberg. Insgesamt fanden sich rund 13 Draußenfunkerinnen und Draußenfunker oben am Turm ein, darunter erfreulicherweise auch viele neue Gesichter zum Kennenlernen, Reinschnuppern und Fachsimpeln.
+
+**Funkbetrieb, “Funkturm” und eine Premiere**
+
+Nachdem die Portabelstationen und Antennen aufgebaut waren, herrschte schnell reger Betrieb sowohl auf FM als auch auf Kurzwelle. Wer noch höher hinaus wollte, nutzte den 24 Meter hohen Hausbergturm selbst – von dort oben ließen sich schon mit dem Handfunkgerät einige richtig schöne QSOs arbeiten. Ein besonderes Highlight des Tages: Christina (DA6CN) mit frisch zugeteiltem Rufzeichen feierte direkt vor Ort ihr allererstes QSO!
+Ein herzliches Dankeschön geht an Norman (DN9FIX), der als verlässlicher Sparringspartner seine Station auf dem Fielddaygelände des Ortsverbands F17 in Leidhecken aufbaute, sodass wir noch zusätzlich etliche QSOs ins Log bringen konnten.
+
+**Bestens versorgt gegen den Dezemberwind**
+
+Da oben am Hausbergturm im Dezember bekanntlich ein frischer Wind weht, kam die Verpflegung vor Ort genau richtig. Neben einigen süßen Leckereien von Gabi (DM7GB) und Peter (DM7KN) - sorgte vor allem Olaf (DL5FH) für leuchtende Augen: Er hatte kurzerhand heiße Linsensuppe per E-Bike und Hundeanhänger mit auf den Berg transportiert – eine großartige Aktion, über die sich bei den winterlichen Temperaturen alle riesig freuten.
+
+Ein rundum gelungener Funktag mit toller Gemeinschaft, spannenden Verbindungen und bester Verpflegung. Vielen Dank an alle, die dabei waren und mitangepackt haben – 73 und bis zum nächsten Mal!
+
+![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/frankfurt/2026-12-05_Winterfest_Frankfurt_01.jpg
+![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/frankfurt/2026-12-05_Winterfest_Frankfurt_02.jpg
+![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/frankfurt/2026-12-05_Winterfest_Frankfurt_03.jpg
+![](/aktivitaeten/2026-12-06_Bericht_Gluehweinpota/frankfurt/2026-12-05_Winterfest_Frankfurt_04.jpg
+
 ## München
 
 Ab 11 Uhr haben sich einige Draußenfunker und interessierte Besucher bei Temperaturen um die -5 °C zum Glühwein-POTA im Landschaftspark Hachinger Tal ([DE-0546](https://pota.app/park/DE-0546)) eingefunden.
