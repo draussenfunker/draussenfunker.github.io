@@ -1,0 +1,1 @@
+var e=`/aktivitaeten/BDM-2024-10/35_10-2024.jpg`;export{e as t};

@@ -1,0 +1,1 @@
+var e=`/aktivitaeten/sommerfest-2024-08-31/2.jpg`;export{e as t};
