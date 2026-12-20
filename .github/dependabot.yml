@@ -9,3 +9,18 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+    ignore:
+      # From these versions on the default theme has a new (VitePress) design. Update
+      # deliberately, together with the styles in docs/.vuepress/styles/index.scss.
+      - dependency-name: "vuepress"
+        versions: [">=2.0.0-rc.33"]
+      - dependency-name: "@vuepress/bundler-vite"
+        versions: [">=2.0.0-rc.33"]
+      - dependency-name: "@vuepress/theme-default"
+        versions: [">=2.0.0-rc.141"]
+      - dependency-name: "@vuepress/plugin-register-components"
+        versions: [">=2.0.0-rc.139"]
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

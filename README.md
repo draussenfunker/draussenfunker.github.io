@@ -4,10 +4,10 @@ This repository holds the website for the ham radio group "Draussenfunker".
 
 ## Setup
 
-Install Nodejs Version 20.
+Install Node.js 26 (LTS).
 
-Run `yarn install` to install the required packages.
-Run `yarn dev` to start the local development environment.
+Run `npm install` to install the required packages.
+Run `npm run dev` to start the local development environment.
 Push to `main` branch to deploy the website.
 
 ## Editing
@@ -46,8 +46,8 @@ updated with every new commit and the preview is deleted when the pull request i
 #### Methode #1
 tl;dr:
 - clone the repository
-- run "yarn install"
-- run "yarn dev"
+- run "npm install"
+- run "npm run dev"
 
 #### Methode #2 
 You got a docker environment running anyway? Lovely:

@@ -21,18 +21,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 20
-          cache: yarn
+          node-version: 26
+          cache: npm
 
       - name: Install Deps
-        run: yarn install --frozen-lockfile
+        run: npm ci
 
       - name: Optimize Images
         run: bash ./optimize.sh
@@ -41,7 +41,7 @@ jobs:
         env:
           NODE_OPTIONS: --max_old_space_size=4096
           DOCS_BASE: /pr-${{ github.event.pull_request.number }}/
-        run: yarn run build
+        run: npm run build
 
       - name: Package
         env:
@@ -52,7 +52,7 @@ jobs:
           echo "$PR_NUMBER" > preview/pr.txt
 
       - name: Upload
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: pr-preview
           path: preview

@@ -12,14 +12,17 @@
     "optimize": "sh ./optimize.sh"
   },
   "devDependencies": {
-    "@vuepress/plugin-active-header-links": "^2.0.0-beta.49",
-    "@vuepress/plugin-back-to-top": "^2.0.0-beta.49",
-    "cypress": "^13.6.4",
-    "vuepress": "^2.0.0-beta.49",
-    "vuepress-plugin-social-share": "^2.0.0-beta.5",
-    "vuepress-plugin-use-pages": "^1.0.5"
+    "@vuepress/bundler-vite": "2.0.0-rc.32",
+    "@vuepress/plugin-register-components": "2.0.0-rc.138",
+    "@vuepress/theme-default": "2.0.0-rc.140",
+    "sass-embedded": "^1.109.0",
+    "vuepress": "2.0.0-rc.32",
+    "vuepress-plugin-social-share": "2.0.0-beta.33"
   },
-  "dependencies": {
-    "@vuepress/plugin-register-components": "^2.0.0-beta.49"
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }

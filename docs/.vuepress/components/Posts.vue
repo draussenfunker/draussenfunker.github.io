@@ -8,7 +8,7 @@
                     </template>
                 </h2>
             </router-link>
-            <img v-if="page.frontmatter.image" class="article-image" :src="page.frontmatter.image"/>
+            <img v-if="page.frontmatter.image" class="article-image" :src="withBase(page.frontmatter.image)"/>
             <p>{{ page.frontmatter.description }}</p>
             <p><router-link :to="page.path">Mehr Erfahren</router-link></p>
 
@@ -19,6 +19,7 @@
 </template>
 <script>
     import {usePages} from '@temp/pages'
+    import {withBase} from 'vuepress/client'
 
     export default {
         props: {
@@ -33,8 +34,7 @@
             const pages = (props.type ?
                 usePages().filter(page => page.frontmatter.type === props.type) :
                 usePages()).sort((a, b) => (b.path > a.path) ? 1 : -1);
-            console.log(pages);
-            return {pages}
+            return {pages, withBase}
         }
     }
 </script>

@@ -16,6 +16,101 @@
   width: 100%; height: 100%;}
 
 
-.home .hero img {
+// full-size header image (the theme sets height="280" on the element)
+.vp-hero .vp-hero-image {
   max-height: 100%;
+  height: auto;
+}
+
+// Colours and links as in the previous theme version (VuePress 2 beta), so the site keeps
+// its look after the update.
+:root {
+  --vp-c-accent: #3eaf7c;
+  --vp-c-text: #2c3e50;
+  --vp-c-text-mute: #4e6e8e;
+  --vp-c-text-subtle: #6a8bad;
+}
+
+[data-theme="dark"] {
+  --vp-c-accent: #3aa675;
+  --vp-c-text: #adbac7;
+  --vp-c-text-mute: #8b9eb0;
+  --vp-c-text-subtle: #8094a8;
+}
+
+.vp-hero-description {
+  color: var(--vp-c-text-subtle);
+}
+
+.vp-feature h2 {
+  color: #3a5169;
+}
+
+[data-theme="dark"] .vp-feature h2 {
+  color: #96a7b7;
+}
+
+[vp-content] a:not(.header-anchor) {
+  text-decoration: none;
+}
+
+// tip/warning boxes: grey or yellow with a coloured bar on the left, no icon (as before)
+.hint-container.tip,
+.hint-container.warning {
+  padding: 0.1rem 1.5rem;
+  border-left: 0.5rem solid;
+  border-radius: 0;
+  font-size: inherit;
+
+  > .hint-container-title {
+    padding-left: 0;
+  }
+
+  > .hint-container-title::before {
+    display: none;
+  }
+}
+
+.hint-container.tip {
+  border-color: #42b983;
+  background: #f3f4f5;
+  color: var(--vp-c-text);
+
+  > .hint-container-title {
+    color: var(--vp-c-text);
+  }
+}
+
+.hint-container.warning {
+  border-color: #e7c000;
+  background: #fffae3;
+  color: #746000;
+
+  > .hint-container-title {
+    color: #ad9000;
+  }
+}
+
+[data-theme="dark"] {
+  .hint-container.tip {
+    border-color: #318a62;
+    background: #2b313a;
+  }
+
+  .hint-container.warning {
+    border-color: #ceab00;
+    background: #7e755b;
+    color: #362e00;
+
+    > .hint-container-title {
+      color: #ceac03;
+    }
+  }
+}
+
+// line spacing in text as before
+p,
+ul,
+ol {
+  line-height: 1.7;
 }
