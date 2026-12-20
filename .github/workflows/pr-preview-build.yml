@@ -1,0 +1,59 @@
+# Builds a preview of a pull request. Runs with the pull request's code, so it gets no
+# secrets and no write access (also for pull requests from forks). Publishing happens in
+# pr-preview-deploy.yml, which only takes the built static files from here.
+name: PR Preview Build
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-preview-build-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    # "labeled" only matters for the label that unlocks previews for new contributors
+    if: github.event.action != 'labeled' || github.event.label.name == 'vorschau'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: yarn
+
+      - name: Install Deps
+        run: yarn install --frozen-lockfile
+
+      - name: Optimize Images
+        run: bash ./optimize.sh
+
+      - name: Build Docs
+        env:
+          NODE_OPTIONS: --max_old_space_size=4096
+          DOCS_BASE: /pr-${{ github.event.pull_request.number }}/
+        run: yarn run build
+
+      - name: Package
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          mkdir preview
+          mv docs/.vuepress/dist preview/site
+          echo "$PR_NUMBER" > preview/pr.txt
+
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: pr-preview
+          path: preview
+          retention-days: 3
