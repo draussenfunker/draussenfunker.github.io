@@ -11,8 +11,11 @@ on:
   workflow_run:
     workflows: [PR Preview Build]
     types: [completed]
-  pull_request_target:
-    types: [closed]
+  # Previews of closed pull requests are removed once a day (pull_request_target on
+  # "closed" is blocked by GitHub for public repositories, and is risky anyway).
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -123,35 +126,40 @@ jobs:
           fi
 
   cleanup:
-    if: github.event_name == 'pull_request_target'
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
-      # the pr-previews branch only, never the pull request's code
       - name: Checkout pr-previews
         uses: actions/checkout@v7
         with:
           ref: pr-previews
           path: pages
 
-      - name: Remove preview
-        env:
-          PR: ${{ github.event.pull_request.number }}
-        run: |
-          cd pages
-          [ -d "pr-$PR" ] || { echo "no preview"; exit 0; }
-          rm -rf "pr-$PR"
-          git checkout -q --orphan neu
-          git add -A
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -q -m "Vorschau für #$PR entfernt"
-          git push -q -f origin HEAD:pr-previews
-
-      - name: Comment
+      - name: Remove previews of closed pull requests
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
-          PR: ${{ github.event.pull_request.number }}
         run: |
-          id=$(gh api "repos/$REPO/issues/$PR/comments" --paginate --jq ".[] | select(.body | startswith(\"$MARKER\")) | .id" | head -1)
-          [ -z "$id" ] || gh api -X PATCH "repos/$REPO/issues/comments/$id" -f body="$MARKER
+          cd pages
+          removed=()
+          for d in pr-*/; do
+            [ -d "$d" ] || continue
+            pr=${d#pr-}; pr=${pr%/}
+            [[ "$pr" =~ ^[0-9]+$ ]] || continue
+            state=$(gh api "repos/$REPO/pulls/$pr" --jq .state)
+            if [ "$state" != open ]; then
+              rm -rf "pr-$pr"
+              removed+=("$pr")
+              id=$(gh api "repos/$REPO/issues/$pr/comments" --paginate --jq ".[] | select(.body | startswith(\"$MARKER\")) | .id" | head -1)
+              [ -z "$id" ] || gh api -X PATCH "repos/$REPO/issues/comments/$id" -f body="$MARKER
           Vorschau gelöscht (Pull Request geschlossen)." > /dev/null
+            fi
+          done
+          if [ ${#removed[@]} -eq 0 ]; then echo "nothing to remove"; exit 0; fi
+          echo "removed: ${removed[*]}"
+          # one commit only, so old previews don't pile up in the history
+          git checkout -q --orphan neu
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Vorschauen entfernt: ${removed[*]}"
+          git push -q -f origin HEAD:pr-previews
