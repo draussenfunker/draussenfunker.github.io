@@ -30,7 +30,7 @@ Piece of cake:
 
 Every pull request gets a preview at `https://preview.draussenfunker.de/pr-<number>/`.
 About 6 minutes after you push, a comment with the link appears in the pull request; it is
-updated with every new commit and the preview is deleted when the pull request is closed.
+updated with every new commit. Previews of closed pull requests are deleted once a day.
 
 - If you have not contributed before, a maintainer first looks at the changes and adds the
   label `vorschau`; the preview follows a few minutes later.
