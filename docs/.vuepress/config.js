@@ -53,15 +53,15 @@ export default defineUserConfig({
       },
       {
         text: "Aktivitäten",
-        link: "/aktivitaeten",
+        link: "/aktivitaeten/",
       },
       {
         text: "Amateurfunk",
-        link: "/amateurfunk",
+        link: "/amateurfunk/",
       },
       {
         text: "Mitmachen",
-        link: "/mitmachen",
+        link: "/mitmachen/",
       },
       {
         text: "DIY",
@@ -75,7 +75,7 @@ export default defineUserConfig({
       },
       {
         text: "FAQ",
-        link: "/faq",
+        link: "/faq/",
       },
       {
         text: "Impressum",
