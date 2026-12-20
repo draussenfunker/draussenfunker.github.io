@@ -48,7 +48,6 @@ An der Idee ändert das nichts: Um mitzumachen, musst du kein Mitglied sein. Dis
 ### Wie werde ich Mitglied?
 Schreib dem Vorstand eine E-Mail an [cq@draussenfunker.de](mailto:cq@draussenfunker.de), dass du Mitglied werden möchtest.
 
-- **Ordentliche Mitgliedschaft:** für natürliche Personen, mit Stimmrecht in der Mitgliederversammlung. Die Mitglieder bestätigen neue ordentliche Mitglieder per Abstimmung.
 - **Fördermitgliedschaft:** für alle, auch für Vereine und Firmen. Ohne Stimmrecht, aber du darfst an der Mitgliederversammlung teilnehmen und mitreden.
 - **Beitrag:** mindestens 5 € im Monat, bis zum 27. Geburtstag mindestens 2 €, bis zum 18. Geburtstag mindestens 1 €. Wer sich den Beitrag nicht leisten kann, kann beim Vorstand eine Ermäßigung oder Befreiung beantragen.
 - Die Mitgliedschaft beginnt mit dem ersten Beitrag. Kündigen kannst du jederzeit zum Jahresende.
