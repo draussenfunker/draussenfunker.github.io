@@ -3,9 +3,21 @@ home: false
 ---
 ## Impressum
 
-Draussenfunker.de ist ein Informationsangebot einer losen Gruppe von Funkamateuren ohne Gewinnerzielungsabsicht oder wirtschaftliche Interessen.
+Angaben gemäß § 5 DDG
 
-Wir verzichten daher auf ein reguläres Impressum.
+Draußenfunker e. V.\
+c/o Harm Aldick\
+Reismühle 18\
+22087 Hamburg
+
+Eingetragen im Vereinsregister beim Amtsgericht Hamburg unter VR 26503.
+
+Vertreten durch den Vorstand (je zwei Vorstandsmitglieder gemeinsam):\
+Harm Aldick, Tobias Conradi, Julius Zeidler
+
+Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: der Vorstand (Harm Aldick, Tobias Conradi, Julius Zeidler), Anschrift wie oben.
+
+E-Mail: [cq@draussenfunker.de](mailto:cq@draussenfunker.de)
 
 ## Kontakt
 Primär sind wir über den [Discord-Server](/mitmachen) erreichbar. Du erreichst uns aber auch per E-Mail: [cq@draussenfunker.de](mailto:cq@draussenfunker.de)
