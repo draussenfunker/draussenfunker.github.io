@@ -26,6 +26,21 @@ Piece of cake:
 - File a corresponding pull request
 - "I don't know what a pull request is!": Just file an issue, we will take good care of you. :)
 
+### Previews
+
+Every pull request gets a preview at `https://preview.draussenfunker.de/pr-<number>/`.
+About 6 minutes after you push, a comment with the link appears in the pull request; it is
+updated with every new commit and the preview is deleted when the pull request is closed.
+
+- If you have not contributed before, a maintainer first looks at the changes and adds the
+  label `vorschau`; the preview follows a few minutes later.
+- Previews are not indexed by search engines and are not the official website.
+- How it works: `.github/workflows/pr-preview-build.yml` builds the pull request without any
+  access rights, `.github/workflows/pr-preview-deploy.yml` copies the result to branch
+  `pr-previews`, which the association's server publishes.
+- Links in raw HTML must not start with `/` (they would point to the live site); use
+  Markdown links or relative paths.
+
 ### Setting up a Development Environment to contribute
 
 #### Methode #1

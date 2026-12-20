@@ -13,6 +13,8 @@ if (typeof socialShare.clientConfigFile === "string") {
 }
 
 module.exports = {
+  // Pull-request previews are served under /pr-<number>/ (see README, "Previews")
+  base: process.env.DOCS_BASE || "/",
   lang: "de-DE",
   title: "Draussenfunker.de | QRV im Grünen",
   description:
