@@ -41,7 +41,7 @@ Jeder ist dazu aufgerufen, sich mit neuen Ideen oder Berichten seiner Funk-Aktio
 Viele von uns nehmen an Aktivitätsprogrammen wie [POTA](https://pota.app), [WWFF](https://wwff.co), [SOTA](https://www.sota.org.uk),… teil. Aber wir sind nicht die Macher hinter diesen Programmen. Wie der Zufall es will, sind viele der Deutschland-Admins von POTA aber bei uns im Discord vertreten, lesen mit und gehen hervorragend auf die Interessen ein, wenn sie direkt angesprochen werden. Die offizielle Anlaufstelle für Fragen zu den Programmen sind aber die jeweiligen Programm-Webseiten wie z.B. [parksontheair.de](https://www.parksontheair.de).
 
 ### Seid ihr ein Verein?
-Ja. Aus der losen Community ist der **Draußenfunker e. V.** geworden: am 28. Dezember 2025 gegründet, Sitz in Hamburg, eingetragen im Vereinsregister beim Amtsgericht Hamburg (VR 26503). Der Verein fördert den Amateurfunk, vor allem die Aus- und Weiterbildung und die Arbeit mit Kindern und Jugendlichen. Satzung, Vereinsordnung und Beitragsordnung sind [öffentlich](https://code.draussenfunker.de/draussenfunker-ev/satzung/src/branch/main/satzung).
+Ja. Aus der losen Community ist der **Draußenfunker e. V.** geworden: am 28. Dezember 2025 gegründet, Sitz in Hamburg, eingetragen im Vereinsregister beim Amtsgericht Hamburg (VR 26503). Der Verein fördert den Amateurfunk, vor allem die Aus- und Weiterbildung und die Arbeit mit Kindern und Jugendlichen.
 
 An der Idee ändert das nichts: Um mitzumachen, musst du kein Mitglied sein. Discord, Aktionen und diese Website stehen allen offen. Der Verein gibt dem Ganzen nur einen festen Rahmen, z. B. für Leihgeräte, Workshops oder die Unterstützung junger Funkinteressierter bei der Prüfung.
 
