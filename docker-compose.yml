@@ -1,10 +1,10 @@
 services:
   dev:
-    image: "node:20"
+    image: "node:26"
     user: "node"
     working_dir: /home/node/app
     volumes:
       - ./:/home/node/app
     ports:
       - "8080:8080"
-    command: sh -c "yarn install && yarn build && yarn dev"
+    command: sh -c "npm install && npm run build && npm run dev"

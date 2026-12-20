@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Download build
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: pr-preview
           path: ${{ runner.temp }}/preview
@@ -79,7 +79,7 @@ jobs:
 
       - name: Checkout pr-previews
         if: steps.pr.outputs.allowed == 'true'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: pr-previews
           path: pages
@@ -128,7 +128,7 @@ jobs:
     steps:
       # the pr-previews branch only, never the pull request's code
       - name: Checkout pr-previews
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: pr-previews
           path: pages

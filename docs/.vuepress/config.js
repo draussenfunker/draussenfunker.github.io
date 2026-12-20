@@ -1,18 +1,25 @@
-const { defaultTheme } = require("@vuepress/theme-default");
-const { socialSharePlugin } = require("vuepress-plugin-social-share");
-const {
-  registerComponentsPlugin,
-} = require("@vuepress/plugin-register-components");
-const { path } = require("@vuepress/utils");
-const { usePagesPlugin } = require("vuepress-plugin-use-pages");
+import { defineUserConfig } from "vuepress";
+import { getDirname, path } from "vuepress/utils";
+import { viteBundler } from "@vuepress/bundler-vite";
+import { defaultTheme } from "@vuepress/theme-default";
+import { registerComponentsPlugin } from "@vuepress/plugin-register-components";
+import { socialSharePlugin } from "vuepress-plugin-social-share";
 
-const socialShare = socialSharePlugin();
+const __dirname = getDirname(import.meta.url);
 
-if (typeof socialShare.clientConfigFile === "string") {
-  socialShare.clientConfigFile = socialShare.clientConfigFile.replace(/\\/g, "/");
-}
+// Activity pages for the <Posts> component (docs/.vuepress/components/Posts.vue):
+// written to @temp/pages.js, only what the list needs.
+const activityPagesPlugin = {
+  name: "activity-pages",
+  onPrepared: async (app) => {
+    const pages = app.pages
+      .filter((p) => p.path.startsWith("/aktivitaeten/"))
+      .map((p) => ({ path: p.path, title: p.title, frontmatter: p.frontmatter }));
+    await app.writeTemp("pages.js", `export const usePages = () => ${JSON.stringify(pages)}`);
+  },
+};
 
-module.exports = {
+export default defineUserConfig({
   // Pull-request previews are served under /pr-<number>/ (see README, "Previews")
   base: process.env.DOCS_BASE || "/",
   lang: "de-DE",
@@ -20,9 +27,11 @@ module.exports = {
   description:
     "Wir sind eine Gruppe von Funkamateuren, die sich mit dem Thema Funken im Freien beschäftigt.",
 
+  bundler: viteBundler(),
+
   plugins: [
-    usePagesPlugin({ startsWith: "/aktivitaeten/" }),
-    socialShare,
+    activityPagesPlugin,
+    socialSharePlugin(),
     registerComponentsPlugin({
       componentsDir: path.resolve(__dirname, "./components"),
     }),
@@ -74,4 +83,4 @@ module.exports = {
       },
     ],
   }),
-};
+});
