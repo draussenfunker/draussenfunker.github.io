@@ -41,7 +41,16 @@ Jeder ist dazu aufgerufen, sich mit neuen Ideen oder Berichten seiner Funk-Aktio
 Viele von uns nehmen an Aktivitätsprogrammen wie [POTA](https://pota.app), [WWFF](https://wwff.co), [SOTA](https://www.sota.org.uk),… teil. Aber wir sind nicht die Macher hinter diesen Programmen. Wie der Zufall es will, sind viele der Deutschland-Admins von POTA aber bei uns im Discord vertreten, lesen mit und gehen hervorragend auf die Interessen ein, wenn sie direkt angesprochen werden. Die offizielle Anlaufstelle für Fragen zu den Programmen sind aber die jeweiligen Programm-Webseiten wie z.B. [parksontheair.de](https://www.parksontheair.de).
 
 ### Seid ihr ein Verein?
-Draussenfunker.de ist kein Verein und auch keine fest organisierte Gruppe. Wir sind eine Anlaufstelle für Funkamateure, die Interesse am Portabelbetrieb haben und sich hier über dieses Thema austauschen wollen.
+Ja. Aus der losen Community ist der **Draußenfunker e. V.** geworden: am 28. Dezember 2025 gegründet, Sitz in Hamburg, eingetragen im Vereinsregister beim Amtsgericht Hamburg (VR 26503). Der Verein fördert den Amateurfunk, vor allem die Aus- und Weiterbildung und die Arbeit mit Kindern und Jugendlichen.
+
+An der Idee ändert das nichts: Um mitzumachen, musst du kein Mitglied sein. Discord, Aktionen und diese Website stehen allen offen. Der Verein gibt dem Ganzen nur einen festen Rahmen, z. B. für Leihgeräte, Workshops oder die Unterstützung junger Funkinteressierter bei der Prüfung.
+
+### Wie werde ich Mitglied?
+Schreib dem Vorstand eine E-Mail an [cq@draussenfunker.de](mailto:cq@draussenfunker.de), dass du Mitglied werden möchtest.
+
+- **Fördermitgliedschaft:** für alle, auch für Vereine und Firmen. Ohne Stimmrecht, aber du darfst an der Mitgliederversammlung teilnehmen und mitreden.
+- **Beitrag:** mindestens 5 € im Monat, bis zum 27. Geburtstag mindestens 2 €, bis zum 18. Geburtstag mindestens 1 €. Wer sich den Beitrag nicht leisten kann, kann beim Vorstand eine Ermäßigung oder Befreiung beantragen.
+- Die Mitgliedschaft beginnt mit dem ersten Beitrag. Kündigen kannst du jederzeit zum Jahresende.
 
 ### Habt ihr eine Linkliste zum Thema Amateurfunk?
 Ja, ihr findet sie [hier](/faq/link-list)
