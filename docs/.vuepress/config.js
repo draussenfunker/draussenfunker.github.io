@@ -64,6 +64,10 @@ export default defineUserConfig({
         link: "/mitmachen/",
       },
       {
+        text: "Verein",
+        link: "/verein/",
+      },
+      {
         text: "DIY",
         children: [
           "/diy/teleskop-viertelwellen-vertical",

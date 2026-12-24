@@ -12,6 +12,8 @@ Reismühle 18\
 
 Eingetragen im Vereinsregister beim Amtsgericht Hamburg unter VR 26503.
 
+Der Verein ist vom Finanzamt Hamburg-Nord als gemeinnützig anerkannt.
+
 Vertreten durch den Vorstand (je zwei Vorstandsmitglieder gemeinsam):\
 Harm Aldick, Tobias Conradi, Julius Zeidler
 
