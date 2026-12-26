@@ -20,6 +20,12 @@ The file `docs/blog/helloworld.md` will be rendered to `/blog/helloworld`, the `
 
 Images and other assets can be placed into the public dir. `docs/.vuepress/public/images/example.png` and be accessed in the browser via `/images/example.png`.
 
+### Anchor links (`docs/.vuepress/client.js`)
+
+VuePress only scrolls to the heading in a link like `…html#die-gipfelbesteigung` once its app has loaded, smoothly, and even if the reader has already scrolled; on a slow connection that is seconds after the page is readable. The inline script in `config.js` (`head`) jumps there as soon as the HTML arrives, and `client.js` keeps the app from scrolling again.
+
+`config.js` also bundles `@vuepress/theme-helper` for the server render (`ssr.noExternal`): theme-default 2.0.0-rc.144 doesn't, and the build fails with `Cannot find package '@internal/routes'`.
+
 ## Contribution
 Piece of cake:
 - File an issue

@@ -27,7 +27,26 @@ export default defineUserConfig({
   description:
     "Wir sind eine Gruppe von Funkamateuren, die sich mit dem Thema Funken im Freien beschäftigt.",
 
-  bundler: viteBundler(),
+  // theme-default 2.0.0-rc.144 moved shared code into @vuepress/theme-helper but
+  // doesn't mark it for the server bundle; loaded from node_modules, it can't
+  // resolve VuePress's @internal/* modules and rendering fails.
+  bundler: viteBundler({
+    viteOptions: { ssr: { noExternal: ["@vuepress/theme-helper"] } },
+  }),
+
+  // Links with an anchor: jump there as soon as the heading is in the page and
+  // hold it there while images above it load, instead of the browser and the
+  // app scrolling there seconds later. Stops as soon as the reader scrolls, taps
+  // or presses a key (client.js reads __dfReaderMoved); if that happens before
+  // the page has loaded, the anchor is dropped from the URL, or the browser
+  // jumps back to it once the app's script has arrived. See client.js.
+  head: [
+    [
+      "script",
+      {},
+      `(function(){var moved=false;window.__dfReaderMoved=false;["wheel","touchstart","keydown","mousedown"].forEach(function(e){addEventListener(e,function(){if(moved)return;moved=true;window.__dfReaderMoved=true;if(location.hash&&document.readyState!=="complete")history.replaceState(history.state,"",location.pathname+location.search)},{passive:true,capture:true})});if(!location.hash)return;var id;try{id=decodeURIComponent(location.hash.slice(1))}catch(e){return}function hold(){if(moved)return;var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:"instant",block:"start"});if(document.readyState!=="complete")requestAnimationFrame(hold)}requestAnimationFrame(hold)})();`,
+    ],
+  ],
 
   plugins: [
     activityPagesPlugin,
