@@ -20,6 +20,10 @@ The file `docs/blog/helloworld.md` will be rendered to `/blog/helloworld`, the `
 
 Images and other assets can be placed into the public dir. `docs/.vuepress/public/images/example.png` and be accessed in the browser via `/images/example.png`.
 
+### Scrolling fix (`docs/.vuepress/client.js`)
+
+VuePress 2.0.0-rc.32 scrolls the page to the heading in the URL on every route change, and the theme's sidebar rewrites that heading while you scroll: the page snapped back to each heading you scrolled past, and links with an anchor jumped late or after the reader had already scrolled. `client.js` and the inline script in `config.js` (`head`) work around this. The theme is pinned at rc.140 (rc.141+ has the new design); once it is updated to one that uses `@vuepress/plugin-active-header-links` 2.0.0-rc.144 or newer, the first part of `client.js` can go.
+
 ## Contribution
 Piece of cake:
 - File an issue
