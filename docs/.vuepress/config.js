@@ -27,7 +27,12 @@ export default defineUserConfig({
   description:
     "Wir sind eine Gruppe von Funkamateuren, die sich mit dem Thema Funken im Freien beschäftigt.",
 
-  bundler: viteBundler(),
+  // theme-default 2.0.0-rc.144 moved shared code into @vuepress/theme-helper but
+  // doesn't mark it for the server bundle; loaded from node_modules, it can't
+  // resolve VuePress's @internal/* modules and rendering fails.
+  bundler: viteBundler({
+    viteOptions: { ssr: { noExternal: ["@vuepress/theme-helper"] } },
+  }),
 
   // Links with an anchor: jump there as soon as the heading is in the page and
   // hold it there while images above it load, instead of the browser and the
