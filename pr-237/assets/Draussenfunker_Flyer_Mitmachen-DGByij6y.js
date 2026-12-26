@@ -1,0 +1,1 @@
+var e=`/pr-237/images/mitmachen/Draussenfunker_Flyer_Mitmachen.jpg`;export{e as t};
