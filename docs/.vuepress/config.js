@@ -89,6 +89,7 @@ export default defineUserConfig({
       {
         text: "DIY",
         children: [
+          { text: "Übersicht", link: "/diy/" },
           "/diy/teleskop-viertelwellen-vertical",
           "/diy/efhw",
           "/diy/t2lt",
