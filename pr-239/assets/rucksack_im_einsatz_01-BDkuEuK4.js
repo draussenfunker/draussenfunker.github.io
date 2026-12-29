@@ -1,0 +1,1 @@
+var e=`/pr-239/images/diy/portabelrucksack/rucksack_im_einsatz_01.jpg`;export{e as t};

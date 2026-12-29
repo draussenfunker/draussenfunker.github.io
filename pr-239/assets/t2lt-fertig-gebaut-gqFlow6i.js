@@ -1,0 +1,1 @@
+var e=`/pr-239/images/diy/t2lt/t2lt-fertig-gebaut.jpeg`;export{e as t};

@@ -1,0 +1,1 @@
+var e=`/pr-239/aktivitaeten/SOMMERFEST-2023/sommerfest_02.jpg`;export{e as t};

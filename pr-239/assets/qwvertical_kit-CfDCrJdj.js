@@ -1,0 +1,1 @@
+var e=`/pr-239/images/diy/teleskop-viertelwellen-vertical/qwvertical_kit.jpg`;export{e as t};

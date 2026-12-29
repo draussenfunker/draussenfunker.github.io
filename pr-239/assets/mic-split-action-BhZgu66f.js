@@ -1,0 +1,1 @@
+var e=`/pr-239/images/diy/mic-splitter-ft-891/mic-split-action.jpeg`;export{e as t};

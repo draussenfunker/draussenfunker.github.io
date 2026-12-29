@@ -1,0 +1,1 @@
+var e=`/pr-239/images/diy/efhw/efhw_1.jpg`;export{e as t};
